@@ -1,0 +1,107 @@
+'@context': https://raw.githubusercontent.com/dandi/schema/master/releases/0.6.0/context.json
+about:
+- identifier: http://purl.obolibrary.org/obo/UBERON_0016634
+  name: premotor cortex
+  schemaKey: Anatomy
+access:
+- contactPoint:
+    schemaKey: ContactPoint
+  schemaKey: AccessRequirements
+  status: dandi:OpenAccess
+assetsSummary:
+  numberOfBytes: 0
+  numberOfFiles: 0
+  schemaKey: AssetsSummary
+citation: Li, Nuo; Daie, Kayvon; Svoboda, Karel; Druckmann, Shaul (2026) Robust neuronal
+  dynamics in premotor cortex during motor planning (Version draft) [Data set]. DANDI
+  Archive. https://dandiarchive.org/dandiset/000011/draft
+contributor:
+- affiliation:
+  - identifier: https://ror.org/013sk6x84
+    name: Janelia Research Campus, Howard Hughes Medical Institute
+    schemaKey: Affiliation
+  identifier: 0000-0002-6613-5018
+  includeInCitation: true
+  name: Li, Nuo
+  roleName:
+  - dcite:Author
+  - dcite:DataCollector
+  schemaKey: Person
+- affiliation:
+  - identifier: https://ror.org/013sk6x84
+    name: Janelia Research Campus, Howard Hughes Medical Institute
+    schemaKey: Affiliation
+  identifier: 0000-0003-4584-8227
+  includeInCitation: true
+  name: Daie, Kayvon
+  roleName:
+  - dcite:Author
+  schemaKey: Person
+- affiliation:
+  - identifier: https://ror.org/013sk6x84
+    name: Janelia Research Campus, Howard Hughes Medical Institute
+    schemaKey: Affiliation
+  identifier: 0000-0002-6670-7362
+  includeInCitation: true
+  name: Svoboda, Karel
+  roleName:
+  - dcite:Author
+  schemaKey: Person
+- affiliation:
+  - identifier: https://ror.org/013sk6x84
+    name: Janelia Research Campus, Howard Hughes Medical Institute
+    schemaKey: Affiliation
+  email: shauld@stanford.edu
+  identifier: 0000-0003-0068-3377
+  includeInCitation: true
+  name: Druckmann, Shaul
+  roleName:
+  - dcite:Author
+  - dcite:ContactPerson
+  schemaKey: Person
+- awardNumber: HHMI
+  identifier: https://ror.org/006w34k90
+  includeInCitation: false
+  name: Howard Hughes Medical Institute
+  roleName:
+  - dcite:Funder
+  schemaKey: Organization
+dateCreated: '2020-03-19T16:07:28.472000+00:00'
+description: Neural activity in the premotor cortex maintains representations that
+  bridge past and future events, such as motor planning, often over several seconds.
+  This study uses electrophysiology and optogenetic perturbations in the mouse premotor
+  cortex (specifically the anterior lateral motor cortex, ALM) to probe the robustness
+  of these persistent neural representations. The research demonstrates that preparatory
+  activity is remarkably robust to large-scale unilateral silencing, with detailed
+  neural dynamics being quickly and selectively restored by the network. However,
+  this selectivity does not recover after bilateral silencing, suggesting that perturbations
+  in one hemisphere are corrected by information from the other. This redundancy across
+  selectively coupled modules is a hallmark of robust control systems. The dataset
+  includes silicon probe recordings and optogenetic perturbation data (using VGAT-ChR2-EYFP
+  and PV-ires-cre mice) during an object location discrimination task.
+ethicsApproval: []
+id: DANDI:000011/draft
+identifier: DANDI:000011
+keywords:
+- optogenetics
+license:
+- spdx:CC-BY-4.0
+manifestLocation:
+- https://api.dandiarchive.org/api/dandisets/000011/versions/draft/assets/
+name: Robust neuronal dynamics in premotor cortex during motor planning
+protocol: []
+relatedResource:
+- identifier: doi:10.1038/nature17643
+  name: Robust neuronal dynamics in premotor cortex during motor planning
+  relation: dcite:IsDescribedBy
+  repository: Nature
+  resourceType: dcite:JournalArticle
+  schemaKey: Resource
+  url: https://doi.org/10.1038/nature17643
+repository: https://dandiarchive.org
+schemaKey: Dandiset
+schemaVersion: 0.6.0
+studyTarget: []
+url: https://dandiarchive.org/dandiset/000011/draft
+version: draft
+wasGeneratedBy: []
